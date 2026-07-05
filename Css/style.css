@@ -1,0 +1,128 @@
+.w-24p{
+    width: 24px;
+}
+
+.w-48p{
+    width: 48px;
+}
+
+.w-40p{
+    width: 40px;
+}
+
+.fs-14{
+    font-size: 14px;
+}
+
+.h-24p{
+    height: 24px;
+}
+
+.h-48p{
+    height: 48px;
+}
+
+.bg-orange{
+    background-color: #fd4129;
+}
+
+.bg-orange-lighter{
+    background-color: #ffedd4;
+}
+
+.bg-blue-lighter{
+    background-color: #dbeafe;
+}
+
+.bg-yellow-lighter{
+    background-color: #fef9c2;
+}
+
+.bg-red-lighter{
+    background-color: #ffe2e2;
+}
+
+.bg-green-lighter{
+    background-color: #dbfce7;
+}
+
+.bg-pink-lighter{
+    background-color: #fce7f3;
+}
+
+.color-orange{
+    color: #fd4129;
+}
+
+.color-orange-lighter{
+    color: #e17100;
+}
+
+.color-red{
+    color: #f54900;
+}
+
+.color-yellow{
+    color: #d08700;
+}
+
+.color-blue{
+    color: #155dfc;
+}
+
+.color-green{
+    color: #00a63e;
+}
+
+.color-pink{
+    color: #e60076;
+}
+
+.fs-20p{
+    font-size: 20px;
+}
+
+.border-orange-lighter{
+    background-color: #ffedd4;
+}
+
+.border-orange{
+    border: 2px solid #ffb86a;
+}
+
+.border-start-brown{
+    border-left:4px solid #ffb900;
+}
+
+.navbar-toggler{
+    border: 0 solid;
+    transition: all 0.3s;
+}
+
+.navbar-toggler:focus{
+    box-shadow: none;
+}
+
+.navbar-toggler:hover{
+    color: #f54900;
+}
+
+.bg-body-white{
+    background-color: #fff;
+}
+
+.bg-body-gary{
+    background-color: #f9fafb;
+}
+
+.nav-link{
+    transition: all 0.2s;
+}
+
+.nav-link:hover{
+    color: #f54900;
+}
+
+.bg-yellow{
+    background-color: #fffbeb;
+}
